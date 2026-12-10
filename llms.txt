@@ -25,6 +25,9 @@
 - [Dry wall contractor Decatur ga](https://local-business-guides.github.io/atlanta-mold-and-cleaning-llc-decatur-ga/dry-wall-contractor-decatur-ga/): Dry wall contractor Decatur ga help for moisture-damaged walls. Ask Atlanta Mold and Cleaning, LLC about a free inspection and next steps.
 - [mold removal Atlanta](https://local-business-guides.github.io/atlanta-mold-and-cleaning-llc-decatur-ga/mold-removal-atlanta/): Mold removal Atlanta for visible mold and musty odors. Request a free inspection from Atlanta Mold and Cleaning, LLC to discuss your property.
 
+## Newsroom
+- [Decatur Property Owners Can Find Mold Removal Information in New Resources](https://local-business-guides.github.io/atlanta-mold-and-cleaning-llc-decatur-ga/news/2026-12-10-decatur-property-owners-can-find-mold-removal/): Atlanta Mold and Cleaning, LLC has published a mold removal guide and a related YouTube video for homeowners and businesses in Decatur. (2026-12-10)
+
 ## Pages
 - [Mold Removal in Decatur ga, Georgia](https://local-business-guides.github.io/atlanta-mold-and-cleaning-llc-decatur-ga/): Get help with mold, moisture, and water damage from a local team serving Decatur ga. Call +1770-895-0991.
 - [About Atlanta Mold and Cleaning, LLC](https://local-business-guides.github.io/atlanta-mold-and-cleaning-llc-decatur-ga/about/): About Atlanta Mold and Cleaning, LLC, Decatur ga.
@@ -32,3 +35,4 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/atlanta-mold-and-cleaning-llc-decatur-ga/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/atlanta-mold-and-cleaning-llc-decatur-ga/news/rss.xml)
